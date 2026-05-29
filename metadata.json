@@ -1,0 +1,6 @@
+{
+  "name": "TerraLink Trade & Impact",
+  "description": "A premium, globally-oriented corporate platform for TerraLink Holdings, a leading import-export brand dedicated to logistics excellence and sustainable, community-driven social impact.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
